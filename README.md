@@ -11,3 +11,4 @@
 | 6 | 6 | [lab6](lab6/) |
 | 7 | 6 | [lab7](lab7/) |
 | 8 | 6 | [lab8](lab8/) |
+| отчёты | - | [reports](reports/) |
